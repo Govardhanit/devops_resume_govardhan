@@ -1,131 +1,19 @@
+import PortfolioLayout, { Tags } from "@/components/PortfolioLayout";
 
-import { motion } from "framer-motion";
-import Navigation from "@/components/Navigation";
-import ParticleBackground from "@/components/ParticleBackground";
-import { Cloud, Server, Database, Code, CloudCog, Shield } from "lucide-react";
+const projects = [
+  { type: "Production experience", title: "API-driven synthetic load balancer monitoring", detail: "Created Datadog synthetic checks for AWS and Azure load balancers using API integrations and JSON-based configurations. Retrieved monitoring metrics to help validate endpoint health and investigate service-impacting alerts.", tags: ["Datadog Synthetics", "AWS", "Azure", "REST API", "JSON", "Load balancers"] },
+  { type: "Production experience", title: "Datadog monitoring onboarding with Ansible", detail: "Automated Datadog agent package installation across servers with Ansible to speed up onboarding and standardize monitoring configuration. Triaged agent connectivity issues when expected data did not appear in Datadog.", tags: ["Datadog Agent", "Ansible", "Monitoring", "Troubleshooting"] },
+  { type: "Production experience", title: "Observability & production incident response", detail: "Used Datadog infrastructure monitors, dashboards and synthetic load-balancer checks, plus Nagios and Grafana, to investigate alerts and coordinate remediation for customer-facing services. Documented findings and actions in Cloud Jira.", tags: ["Datadog", "Nagios", "Grafana", "Cloud Jira", "Incident response"] },
+  { type: "Personal AWS lab", title: "Scalable web application on AWS", detail: "Built a two-AZ VPC with private EC2 instances, an Application Load Balancer and Auto Scaling. Investigated a 502 response and a separate target health-check issue.", tags: ["VPC", "EC2", "ALB", "Auto Scaling"], url: "https://github.com/Govardhanit/aws-scalable-webapp-architecture" },
+  { type: "Personal AWS lab", title: "Jenkins on Amazon EC2", detail: "Set up an Ubuntu EC2 instance for Jenkins with network access controls, and validated access to the service.", tags: ["EC2", "Ubuntu", "Jenkins", "Security groups"] },
+  { type: "Personal AWS lab", title: "Secure VPC with EC2 instances", detail: "Designed public and private subnets, route tables, and access controls to practice secure cloud networking.", tags: ["VPC", "EC2", "IAM", "NAT Gateway"] },
+  { type: "Previous work", title: "Azure CI/CD for a .NET Core API", detail: "Worked with YAML-based Azure DevOps pipelines for build, test and deployment. Integrated xUnit validation and deployed to Azure Web Apps.", tags: ["Azure DevOps", "YAML", ".NET Core", "xUnit"] },
+  { type: "Previous work", title: "MOMKit reporting tool", detail: "Developed manufacturing reports and dashboards using .NET Core Web API and MySQL.", tags: [".NET Core", "Web API", "MySQL", "Swagger"] },
+];
 
-const Projects = () => {
-  const projects = [
-    {
-      title: "Deployed Jenkins on Amazon EC2 with Secure Internet Access",
-      description: "Created and set up an EC2 instance in AWS to run a web application. Configured security settings to allow safe access from the internet and successfully tested the application from outside AWS.",
-      tech: ["AWS EC2", "Security Groups", "IAM", "SSH", "HTTP/HTTPS", "Ubuntu", "Putty","Jenkins"],
-  icon: Server,
-      color: "from-orange-400 to-orange-600"
-    },
-    {
-      title: "Secure VPC Setup with EC2 Instances",
-      description: "Designed a custom VPC with public and private subnets, route tables, and secure network access. Provisioned EC2 instances with IAM roles, Internet/NAT Gateways, and enforced access controls. Validated connectivity and security compliance across the environment.",
-      tech: ["AWS VPC", "EC2", "IAM", "Security Groups", "NACLs", "Internet Gateway", "NAT Gateway", "SSH"],
-      icon: Shield,
-      color: "from-blue-400 to-blue-600"
-    },
-    {
-      title: "MOMKit Reporting Tool",
-      description: "Developed a comprehensive reporting tool using .NET Core Web API and MySQL for manufacturing operations management with real-time data visualization.",
-      tech: [".NET Core", "Web API", "MySQL", "Swagger UI", "Bootstrap"],
-      icon: Database,
-      color: "from-green-400 to-green-600"
-    },
-     {
-      title: "Azure CI/CD Deployment for .NET Core Application (Company Project)",
-      description: "Built YAML-based Azure DevOps pipelines for automated build, test, and deployment of ASP.NET Core API. Integrated Xunit testing for automated validation. Deployed workloads to Azure Web Apps for scalability.",
-      tech: ["Azure DevOps", "YAML Pipelines", ".NET Core", "ASP.NET Core API", "Xunit", "CI/CD"],
-      icon: Cloud,
-      color: "from-indigo-400 to-indigo-600"
-    },
-   
-  ];
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { y: 20, opacity: 0 },
-    visible: {
-      y: 0,
-      opacity: 1,
-      transition: {
-        duration: 0.6,
-      },
-    },
-  };
-
-  return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative">
-      <ParticleBackground />
-      <Navigation />
-      
-      <div className="pt-24 pb-16 px-6 lg:px-12 relative z-10">
-        <div className="max-w-6xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 50 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="text-center mb-16"
-          >
-            <h1 className="text-5xl lg:text-6xl font-bold text-white mb-6">
-              My <span className="bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">Projects</span>
-            </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              Showcasing my DevOps journey through hands-on projects and real-world implementations
-            </p>
-          </motion.div>
-
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            animate="visible"
-            className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
-          >
-            {projects.map((project, index) => (
-              <motion.div
-                key={index}
-                variants={itemVariants}
-                whileHover={{ scale: 1.05, y: -10 }}
-                className="bg-white/5 backdrop-blur-sm rounded-lg border border-white/10 overflow-hidden group hover:bg-white/10 transition-all duration-300"
-              >
-                <div className="p-6">
-                  <div className="flex items-center mb-4">
-                    <div className={`p-3 rounded-lg bg-gradient-to-r ${project.color} mr-4 group-hover:scale-110 transition-transform duration-300`}>
-                      <project.icon className="text-white" size={24} />
-                    </div>
-                    <h3 className="text-white font-semibold text-lg group-hover:text-indigo-400 transition-colors duration-300">
-                      {project.title}
-                    </h3>
-                  </div>
-                  
-                  <p className="text-gray-300 mb-4 leading-relaxed">
-                    {project.description}
-                  </p>
-                  
-                  <div className="flex flex-wrap gap-2">
-                    {project.tech.map((tech, techIndex) => (
-                      <span
-                        key={techIndex}
-                        className="px-3 py-1 bg-indigo-500/20 text-indigo-300 rounded-full text-sm border border-indigo-400/30"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-                
-                <div className={`h-1 bg-gradient-to-r ${project.color} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left`}></div>
-              </motion.div>
-            ))}
-          </motion.div>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export default Projects;
+export default function Projects() {
+  return <PortfolioLayout>
+    <section className="page-intro"><p className="eyebrow">Selected work</p><h1>Projects that build practical skills<span className="accent">.</span></h1><p className="lead">Cloud architecture labs and previous software engineering projects. Production customer work is described without exposing customer names or internal systems.</p></section>
+    <section className="card-grid project-grid">{projects.map(project => <article key={project.title} className="panel project-card"><p className="eyebrow">{project.type}</p><h2>{project.title}</h2><p>{project.detail}</p><Tags items={project.tags}/>{project.url && <a className="text-link" href={project.url} target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>}</article>)}</section>
+  </PortfolioLayout>;
+}
