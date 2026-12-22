@@ -3,10 +3,10 @@ import Navigation from "./Navigation";
 
 export const workAreas = [
   { title: "Monitoring & observability", detail: "Monitor cloud infrastructure and applications with Datadog and Nagios. Use dashboards, CPU/memory/disk alerts, API-driven AWS/Azure synthetic load-balancer checks and retrieved metrics to identify availability and performance issues.", tags: ["Datadog", "Nagios", "Grafana"] },
-  { title: "Incident troubleshooting", detail: "Triage CPU, memory, disk, application and connectivity alerts. Collect diagnostic evidence, coordinate with technical teams, support recovery and capture findings in Cloud Jira.", tags: ["Incident response", "Jira", "Windows & Linux"] },
-  { title: "Customer onboarding & critical accounts", detail: "Support onboarding and operations for high-priority customer environments within a platform serving 2,000+ customers. Coordinate escalations and investigate service-impacting issues with customer-facing and L3 teams.", tags: ["Customer onboarding", "Escalations", "Stakeholder coordination"] },
+  { title: "Incident troubleshooting", detail: "Triage CPU, memory, disk, application and connectivity alerts. Collect diagnostic evidence, collaborate with engineering teams, coordinate service restoration and capture findings in Cloud Jira.", tags: ["Incident response", "Jira", "Windows & Linux"] },
+  { title: "Customer onboarding & critical accounts", detail: "Coordinate onboarding and cloud operations for high-priority customer environments within a platform serving 2,000+ customers. Coordinate escalations and investigate service-impacting issues with customer-facing and L3 teams.", tags: ["Customer onboarding", "Escalations", "Stakeholder coordination"] },
   { title: "Datadog deployment automation", detail: "Use Ansible to automate installation and configuration of Datadog agent packages across servers, standardizing monitoring onboarding and reducing repetitive manual steps.", tags: ["Ansible", "Datadog Agent", "Automation"] },
-  { title: "Multi-cloud infrastructure", detail: "Assess storage utilization across AWS, Azure and GCP, recommend capacity changes to customers, and support infrastructure remediation and validation.", tags: ["AWS", "Azure", "GCP"] },
+  { title: "Multi-cloud infrastructure", detail: "Assess storage utilization across AWS, Azure and GCP, recommend capacity changes to customers, and carry out infrastructure remediation and validation.", tags: ["AWS", "Azure", "GCP"] },
 ];
 
 export function Tags({ items }: { items: string[] }) {

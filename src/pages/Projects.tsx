@@ -7,8 +7,8 @@ const projects = [
   { type: "Personal AWS lab", title: "Scalable web application on AWS", detail: "Built a two-AZ VPC with private EC2 instances, an Application Load Balancer and Auto Scaling. Investigated a 502 response and a separate target health-check issue.", tags: ["VPC", "EC2", "ALB", "Auto Scaling"], url: "https://github.com/Govardhanit/aws-scalable-webapp-architecture" },
   { type: "Personal AWS lab", title: "Jenkins on Amazon EC2", detail: "Set up an Ubuntu EC2 instance for Jenkins with network access controls, and validated access to the service.", tags: ["EC2", "Ubuntu", "Jenkins", "Security groups"] },
   { type: "Personal AWS lab", title: "Secure VPC with EC2 instances", detail: "Designed public and private subnets, route tables, and access controls to practice secure cloud networking.", tags: ["VPC", "EC2", "IAM", "NAT Gateway"] },
-  { type: "Previous work", title: "Azure CI/CD for a .NET Core API", detail: "Worked with YAML-based Azure DevOps pipelines for build, test and deployment. Integrated xUnit validation and deployed to Azure Web Apps.", tags: ["Azure DevOps", "YAML", ".NET Core", "xUnit"] },
-  { type: "Previous work", title: "MOMKit reporting tool", detail: "Developed manufacturing reports and dashboards using .NET Core Web API and MySQL.", tags: [".NET Core", "Web API", "MySQL", "Swagger"] },
+  { type: "Previous work", title: "Azure CI/CD for application deployment", detail: "Worked with Azure DevOps pipelines for automated builds, testing and application deployment.", tags: ["Azure DevOps", "CI/CD", "Automated testing", "Deployment"] },
+  { type: "Previous work", title: "MOMKit reporting tool", detail: "Developed manufacturing reports and application dashboards to streamline reporting workflows.", tags: ["Software development", "Application dashboards", "Reporting"] },
 ];
 
 export default function Projects() {

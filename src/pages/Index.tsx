@@ -8,7 +8,7 @@ export default function Index() {
         <p className="eyebrow"><span className="status-dot"/> Cloud Engineer · Chennai, India</p>
         <h1>Hi, I'm<br/>Govardhan P<span className="accent">.</span></h1>
         <p className="hero-subtitle">Building reliable cloud operations.</p>
-        <p className="lead">I support production infrastructure, monitoring automation, incident response and customer onboarding across AWS, Azure and GCP. My software engineering background helps me troubleshoot across application and infrastructure layers.</p>
+        <p className="lead">I work across AWS, Azure and GCP production environments, automating observability, troubleshooting infrastructure and applications, and coordinating customer onboarding. My software engineering background connects application development with cloud operations.</p>
         <div className="hero-actions">
           <Link className="primary-button" to="/cv">View experience <span aria-hidden="true">↗</span></Link>
           <Link className="secondary-button" to="/projects">Explore projects</Link>
@@ -19,14 +19,14 @@ export default function Index() {
         <img className="profile-image" src="/uploads/profile.jpg" alt="Govardhan P" width="240" height="240"/>
         <div><p className="eyebrow">Current role</p><h2>Cloud Engineer</h2><p>Kripya Solutions · Dec 2025 – Present</p></div>
         <div className="profile-divider"/>
-        <p className="small">Previous experience: Software Engineer (.NET) · NJS Infotech</p>
+        <p className="small">Previous experience: Software Engineer · Development & DevOps · NJS Infotech</p>
         <div className="inline-links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Govardhanit">GitHub ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/govardhan-p/">LinkedIn ↗</a></div>
       </aside>
     </section>
     <section className="section">
       <div className="section-heading"><div><p className="eyebrow">01 / What I do</p><h2>Cloud operations, end to end</h2></div><p>From the first alert to troubleshooting, coordination and follow-through.</p></div>
       <div className="impact-strip">
-        <div><strong>2,000+</strong><span>Customers supported by the platform</span></div>
+        <div><strong>2,000+</strong><span>Customers served by the platform</span></div>
         <div><strong>3 clouds</strong><span>AWS, Azure &amp; GCP operations</span></div>
         <div><strong>Datadog + Ansible</strong><span>Repeatable monitoring installation</span></div>
       </div><WorkAreas/>
