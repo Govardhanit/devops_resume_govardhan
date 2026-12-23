@@ -28,7 +28,7 @@ export default function Index() {
       <div className="impact-strip">
         <div><strong>2,000+</strong><span>Customers served by the platform</span></div>
         <div><strong>3 clouds</strong><span>AWS, Azure &amp; GCP operations</span></div>
-        <div><strong>Datadog + Ansible</strong><span>Repeatable monitoring installation</span></div>
+        <div><strong>Datadog + Ansible</strong><span>Automated Datadog Agent installation across servers</span></div>
       </div><WorkAreas/>
     </section>
     <section className="section compact-section"><p className="eyebrow">02 / Projects & growth</p><h2>Learning by building.</h2><p className="lead">Hands-on AWS architecture labs and CI/CD projects complement my day-to-day production operations. I'm building toward site reliability engineering.</p><Link className="text-link" to="/projects">View selected projects →</Link></section>
